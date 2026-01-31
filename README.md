@@ -1,4 +1,5 @@
-📌Live Demo:  https://priyabariya83.github.io/pizza-restaurant/
+📌Live Demo: 
+[View Live Demo](https://priyabariya83.github.io/pizza-restaurant/)
 
 # Pizza Paradise Restaurant Landing Page
 
@@ -105,6 +106,7 @@ Edit the CSS variables in `style.css`:
     --dark-color: #2c3e50;         /* Dark text/background */
     --light-color: #ecf0f1;        /* Light background */
 }
+
 
 
 
