@@ -1,3 +1,4 @@
+Live Demo: https://priyabariya83.github.io/pizza-restaurant/
 # Pizza Paradise Restaurant Landing Page
 
 A fully responsive restaurant landing page for a pizza restaurant, built with HTML, CSS, and JavaScript.
@@ -103,6 +104,7 @@ Edit the CSS variables in `style.css`:
     --dark-color: #2c3e50;         /* Dark text/background */
     --light-color: #ecf0f1;        /* Light background */
 }
+
 
 
 
