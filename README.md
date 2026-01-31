@@ -74,19 +74,8 @@ pizza-restaurant/
 5. **Smooth Scrolling**: For anchor links
 6. **Form Validation**: For newsletter subscription
 7. **Back to Top**: Scroll to top functionality
-
+   
 ## Customization
-
-### Colors
-Edit the CSS variables in `style.css`:
-```css
-:root {
-    --primary-color: #e74c3c;      /* Main brand color */
-    --primary-dark: #c0392b;       /* Darker shade for hover */
-    --secondary-color: #f39c12;    /* Secondary accent color */
-    --dark-color: #2c3e50;         /* Dark text/background */
-    --light-color: #ecf0f1;        /* Light background */
-}
 
 ## Features Implemented:
 
@@ -101,4 +90,19 @@ Edit the CSS variables in `style.css`:
 9. **Back to Top Button** - Easy navigation
 10. **Modern Design** - Clean, attractive layout with pizza-themed colors
 
+
 The site is ready to use! You can customize colors, content, and images to match your specific pizza restaurant branding.
+
+### Colors
+Edit the CSS variables in `style.css`:
+```css
+:root {
+    --primary-color: #e74c3c;      /* Main brand color */
+    --primary-dark: #c0392b;       /* Darker shade for hover */
+    --secondary-color: #f39c12;    /* Secondary accent color */
+    --dark-color: #2c3e50;         /* Dark text/background */
+    --light-color: #ecf0f1;        /* Light background */
+}
+
+
+
